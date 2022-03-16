@@ -10,4 +10,4 @@ The mod is currently only available for forge and fabric version 1.18.2. Older v
 
 You can download the mod on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/goat) or search for `goat` or `oh my goat` in the CurseForge App.
 
-I only upload my mods to CurseForge, therefore be aware if you find any of my mods on repost sites like `9minecraft.net` or `wminecraft.net`, it's illegal and can contain viruses. For more information about mod reposting visit [StopModReposts](https://stopmodreposts.org/).
+I only upload my mods to CurseForge, therefore be aware if you find any of my mods on repost sites like `9minecraft.net`, it's illegal and can contain viruses. For more information about mod reposting visit [StopModReposts](https://stopmodreposts.org/).
