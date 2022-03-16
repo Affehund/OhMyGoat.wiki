@@ -36,7 +36,7 @@ When using [Configured](https://www.curseforge.com/minecraft/mc-mods/configured)
 ## Datapacks
 First you must create a [Datapack](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_data_pack) and place it inside your world folder or use a mod like [Global Data- & Resourcepacks](https://www.curseforge.com/minecraft/mc-mods/drp-global-datapack).
 After that you can edit or replace tags, recipes or loot tables from the mod (located [here](https://github.com/Affehund/OhMyGoat/src/main/resources/data/ohmygoat)).
-### Example: 
+### Example
 If you want to add the goat horns and there functionality to another mod's helmet, you must create a file in your datapack under `./ohmygoat/tags/items` called `horned_helmets.json`, where you can add the new helmet:
 ```json
 {
